@@ -1,0 +1,15 @@
+{
+  "api_url": "https://mundialito.site/api/",
+  "api_base_urls": [
+    "https://mundialito.site/api/",
+    "https://mundialito.website/api/"
+  ],
+  "api": {
+    "primary": "https://mundialito.site/api/",
+    "fallbacks": [
+      "https://mundialito.website/api/"
+    ],
+    "ttl_seconds": 1800
+  },
+  "ttl_seconds": 1800
+}
